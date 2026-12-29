@@ -1,0 +1,4 @@
+Cloud Computing Overview
+Cloud computing provides on-demand network access to a shared pool of configurable computing resources such as networks, servers, storage, applications, and services. Resources can be rapidly provisioned and released with minimal management effort or provider interaction.
+Cloud computing lets organizations use computing resources without purchasing and maintaining every physical server themselves. Customers access services over a network and commonly pay according to usage or subscription.
+The NIST cloud model is described through five essential characteristics, three service models, and four deployment models. Cloud computing can improve flexibility, scalability, and access to managed infrastructure, but organizations must consider security, privacy, availability, compliance, and cost.

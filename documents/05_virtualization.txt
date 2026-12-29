@@ -1,0 +1,5 @@
+Virtualization
+Virtualization creates a virtual version of computing resources, such as servers, operating systems, storage, or networks. It allows multiple isolated virtual machines to run on one physical host, improving resource utilization and flexibility.
+A hypervisor is software or firmware that creates and runs virtual machines. A Type 1 (bare-metal) hypervisor runs directly on physical hardware. A Type 2 (hosted) hypervisor runs on top of a host operating system.
+A virtual machine (VM) behaves like a computer with virtual CPU, memory, storage, and networking. A VM template is a preconfigured image containing an operating system, software, and settings, used to create new VMs quickly and consistently.
+Examples of hypervisor tools include VMware ESXi, Microsoft Hyper-V, Oracle VirtualBox, KVM, and Xen.

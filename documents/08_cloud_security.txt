@@ -1,0 +1,5 @@
+Cloud Security
+Cloud security is a shared responsibility between the cloud provider and the customer. The provider is responsible for security of the cloud, including the underlying facilities and infrastructure. The customer remains responsible for security in the cloud according to the selected service model, including identities, data, configurations, and applications.
+Important controls include identity and access management, least privilege, multi-factor authentication, encryption at rest and in transit, secure configuration, logging, monitoring, patching, backups, and incident response.
+A data breach can expose confidential information. Misconfigured storage, weak credentials, excessive permissions, unpatched systems, and insecure interfaces can increase risk. Organizations should classify data, restrict access, monitor activity, and test recovery procedures.
+Compliance requirements depend on the organization, data, industry, and jurisdiction. Using a cloud provider does not automatically make a customer's workload compliant.

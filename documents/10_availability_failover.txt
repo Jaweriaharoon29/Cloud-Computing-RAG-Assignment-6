@@ -1,0 +1,5 @@
+Availability and Failover
+Availability describes whether a system is operational and accessible when needed. High availability uses design techniques that reduce downtime, such as redundancy, health monitoring, automated recovery, and removal of single points of failure.
+Failover is the process of switching to a standby component or system when the primary component fails. Failover may be automatic or manual. A failback process returns service to the original or preferred system after recovery.
+Redundancy can be provided across servers, storage devices, network paths, availability zones, or geographic regions. Replication copies data between systems, but replication alone is not a backup because accidental deletion or corruption may also be replicated.
+Disaster recovery planning identifies critical services, dependencies, recovery priorities, RTO, and RPO. Plans should be tested regularly through restore tests, failover exercises, and documented reviews.

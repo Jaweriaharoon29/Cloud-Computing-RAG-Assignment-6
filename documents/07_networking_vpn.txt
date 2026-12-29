@@ -1,0 +1,5 @@
+Cloud Networking and VPN
+Cloud networking connects cloud resources, users, and on-premises systems. Common network scopes include PAN (Personal Area Network), LAN (Local Area Network), MAN (Metropolitan Area Network), and WAN (Wide Area Network).
+The TCP/IP model is commonly described with four layers: Application, Transport, Internet, and Network Access. IP provides addressing and routing between networks. TCP provides reliable, connection-oriented delivery; UDP provides connectionless delivery with lower overhead.
+A Virtual Private Network (VPN) creates an encrypted tunnel across an untrusted network, allowing remote users or sites to communicate securely with a private network. VPN security depends on strong authentication, encryption, key management, and secure endpoint configuration.
+Cloud network controls may include virtual networks, subnets, route tables, firewalls or security groups, network access control lists, load balancers, and private connectivity.

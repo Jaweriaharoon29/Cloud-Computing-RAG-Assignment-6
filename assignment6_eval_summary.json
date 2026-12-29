@@ -1,0 +1,22 @@
+[
+  {
+    "run": "v0",
+    "total_questions": 20,
+    "answerable_questions": 17,
+    "answerable_hits_at_5": 16,
+    "recall_at_5": 0.9412,
+    "must_refuse_questions": 3,
+    "refusal_signal_hits": 0,
+    "refusal_signal_accuracy": 0.0
+  },
+  {
+    "run": "v1",
+    "total_questions": 20,
+    "answerable_questions": 17,
+    "answerable_hits_at_5": 16,
+    "recall_at_5": 0.9412,
+    "must_refuse_questions": 3,
+    "refusal_signal_hits": 0,
+    "refusal_signal_accuracy": 0.0
+  }
+]

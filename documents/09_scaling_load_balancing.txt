@@ -1,0 +1,5 @@
+Scaling and Load Balancing
+Scalability is the ability of a system to handle increased workload by adding resources. Vertical scaling (scale up) increases the capacity of an existing machine, such as adding CPU or memory. Horizontal scaling (scale out) adds more machines or instances to share the workload.
+Elasticity is the ability to provision and release resources dynamically as demand changes. Scalability describes the ability to handle growth; elasticity emphasizes matching resources to changing demand.
+A load balancer distributes incoming requests across multiple servers or service instances. It can improve availability, responsiveness, and resource utilization. Health checks help avoid sending traffic to unhealthy instances.
+Auto scaling adjusts the number or size of resources according to policies, schedules, or metrics such as CPU utilization, request count, or queue depth. Poorly chosen thresholds can cause instability or unnecessary cost.

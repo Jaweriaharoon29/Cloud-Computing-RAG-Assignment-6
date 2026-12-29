@@ -1,0 +1,14 @@
+[project]
+name = "cloud-rag-project-2"
+version = "2.0.0"
+description = "Framework-free RAG over cloud computing documents with PDF ingestion, citations and evaluation."
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "numpy>=2.0.0",
+  "sentence-transformers>=3.0.0",
+  "pymupdf>=1.24.0",
+  "python-dotenv>=1.0.0",
+  "requests>=2.32.0",
+  "streamlit>=1.40.0"
+]
+

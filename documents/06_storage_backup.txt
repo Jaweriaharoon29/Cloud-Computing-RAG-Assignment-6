@@ -1,0 +1,5 @@
+Cloud Storage and Backup
+Cloud storage keeps data on provider-managed infrastructure and makes it accessible through a network. Common storage categories include object storage for unstructured objects, block storage for virtual disks and databases, and file storage for shared file systems.
+A backup is a separate copy of data that can be used to restore information after deletion, corruption, hardware failure, or another incident. A backup policy should define what is backed up, frequency, retention period, encryption, access controls, and restore testing.
+A Storage Area Network (SAN) is a high-speed dedicated network that connects servers to centralized storage. Benefits can include centralized storage management, fast access, scalability, and support for backup and disaster recovery.
+A recovery plan should define recovery time objective (RTO), the maximum acceptable time to restore a service, and recovery point objective (RPO), the maximum acceptable amount of data loss measured in time.

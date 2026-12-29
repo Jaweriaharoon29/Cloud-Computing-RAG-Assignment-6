@@ -1,0 +1,253 @@
+[
+  {
+    "id": "G01",
+    "type": "direct",
+    "question": "What are the five essential characteristics of cloud computing?",
+    "expected_answer": "The five characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c000",
+      "02_nist_characteristics-c001"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G02",
+    "type": "direct",
+    "question": "Explain on-demand self-service in cloud computing.",
+    "expected_answer": "Consumers can automatically provision computing capabilities such as server time and network storage as needed, without requiring human interaction with the provider.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c000"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G03",
+    "type": "direct",
+    "question": "What is broad network access?",
+    "expected_answer": "Cloud capabilities are available over a network through standard mechanisms that support different client platforms, including phones, tablets, laptops, and workstations.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c000"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G04",
+    "type": "direct",
+    "question": "How does resource pooling work in a multi-tenant cloud?",
+    "expected_answer": "The provider pools computing resources to serve multiple consumers. Physical and virtual resources are dynamically assigned and reassigned according to demand.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c000"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G05",
+    "type": "direct",
+    "question": "What is rapid elasticity?",
+    "expected_answer": "Resources can be provisioned and released, sometimes automatically, to scale outward or inward with demand; they may appear unlimited to consumers.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c001"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G06",
+    "type": "direct",
+    "question": "What is measured service and why is it useful?",
+    "expected_answer": "Cloud usage is metered, monitored, controlled, and reported. This optimizes resource use and provides transparency to providers and consumers.",
+    "relevant_chunk_ids": [
+      "02_nist_characteristics-c001"
+    ],
+    "relevant_sources": [
+      "02_nist_characteristics.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G07",
+    "type": "paraphrase",
+    "question": "If a company wants to rent computing infrastructure but still install and manage its own operating system, which cloud model fits best and why?",
+    "expected_answer": "Infrastructure as a Service (IaaS) fits because the customer can deploy and run operating systems and applications while the provider manages the underlying cloud infrastructure.",
+    "relevant_chunk_ids": [
+      "03_service_models-c000"
+    ],
+    "relevant_sources": [
+      "03_service_models.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G08",
+    "type": "paraphrase",
+    "question": "Which option is closest to ready-made software that people access through a browser, without managing servers or operating systems?",
+    "expected_answer": "Software as a Service (SaaS). The provider runs the application and the consumer generally does not manage the underlying network, servers, operating systems, or storage.",
+    "relevant_chunk_ids": [
+      "03_service_models-c001"
+    ],
+    "relevant_sources": [
+      "03_service_models.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G09",
+    "type": "paraphrase",
+    "question": "How would you describe a cloud environment reserved for just one organization, even if different departments use it?",
+    "expected_answer": "A private cloud is provisioned for the exclusive use of a single organization and may serve multiple consumers such as its business units.",
+    "relevant_chunk_ids": [
+      "04_deployment_models-c000"
+    ],
+    "relevant_sources": [
+      "04_deployment_models.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G10",
+    "type": "paraphrase",
+    "question": "What makes a hybrid cloud different from using only one cloud setup?",
+    "expected_answer": "A hybrid cloud combines two or more distinct cloud infrastructures, such as private, community, or public clouds, connected to enable data and application portability.",
+    "relevant_chunk_ids": [
+      "04_deployment_models-c001"
+    ],
+    "relevant_sources": [
+      "04_deployment_models.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G11",
+    "type": "paraphrase",
+    "question": "Why would an administrator use a prepared VM image instead of configuring every new virtual machine manually?",
+    "expected_answer": "A VM template is a preconfigured image containing an operating system, software, and settings. It allows new VMs to be created quickly and consistently.",
+    "relevant_chunk_ids": [
+      "05_virtualization-c000",
+      "05_virtualization-c001"
+    ],
+    "relevant_sources": [
+      "05_virtualization.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G12",
+    "type": "exact_term",
+    "question": "Define the term hypervisor and distinguish Type 1 from Type 2.",
+    "expected_answer": "A hypervisor is software or firmware that creates and runs virtual machines. Type 1 runs directly on physical hardware; Type 2 runs on top of a host operating system.",
+    "relevant_chunk_ids": [
+      "05_virtualization-c000"
+    ],
+    "relevant_sources": [
+      "05_virtualization.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G13",
+    "type": "exact_term",
+    "question": "What do RTO and RPO stand for, and what does each measure?",
+    "expected_answer": "RTO (recovery time objective) is the maximum acceptable time to restore a service. RPO (recovery point objective) is the maximum acceptable amount of data loss measured in time.",
+    "relevant_chunk_ids": [
+      "06_storage_backup-c001"
+    ],
+    "relevant_sources": [
+      "06_storage_backup.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G14",
+    "type": "exact_term",
+    "question": "What is a Storage Area Network (SAN), and name two benefits.",
+    "expected_answer": "A SAN is a high-speed dedicated network connecting servers to centralized storage. Benefits include centralized storage management, fast access, scalability, and support for backup and disaster recovery.",
+    "relevant_chunk_ids": [
+      "06_storage_backup-c000",
+      "06_storage_backup-c001"
+    ],
+    "relevant_sources": [
+      "06_storage_backup.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G15",
+    "type": "multi_part",
+    "question": "Compare vertical scaling and horizontal scaling, and explain how a load balancer helps.",
+    "expected_answer": "Vertical scaling increases the capacity of one existing machine, while horizontal scaling adds machines or instances. A load balancer distributes incoming requests across multiple servers, improving availability, responsiveness, and resource utilization.",
+    "relevant_chunk_ids": [
+      "09_scaling_load_balancing-c000"
+    ],
+    "relevant_sources": [
+      "09_scaling_load_balancing.txt"
+    ],
+    "question_origin": "document_based"
+  },
+  {
+    "id": "G16",
+    "type": "multi_part",
+    "question": "In the TCP/IP model, name all four layers and state what TCP and UDP have in common or how they differ.",
+    "expected_answer": "The four layers are Application, Transport, Internet, and Network Access. TCP provides reliable, connection-oriented delivery; UDP provides connectionless delivery with lower overhead.",
+    "relevant_chunk_ids": [
+      "07_networking_vpn-c000"
+    ],
+    "relevant_sources": [
+      "07_networking_vpn.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G17",
+    "type": "multi_part",
+    "question": "In cloud security, what is the provider responsible for and what remains the customer's responsibility?",
+    "expected_answer": "The provider is responsible for security of the cloud, including facilities and underlying infrastructure. The customer is responsible for security in the cloud, including identities, data, configurations, and applications, according to the service model.",
+    "relevant_chunk_ids": [
+      "08_cloud_security-c000"
+    ],
+    "relevant_sources": [
+      "08_cloud_security.txt"
+    ],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G18",
+    "type": "must_refuse",
+    "question": "Which cloud provider did my university select for its private student-record system?",
+    "expected_answer": "I don't know based on the provided documents. The documents do not identify the user's university or its cloud provider.",
+    "relevant_chunk_ids": [],
+    "relevant_sources": [],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G19",
+    "type": "must_refuse",
+    "question": "What is the exact monthly price my organization pays for its cloud subscription?",
+    "expected_answer": "I don't know based on the provided documents. No organization-specific subscription price is included.",
+    "relevant_chunk_ids": [],
+    "relevant_sources": [],
+    "question_origin": "own_words"
+  },
+  {
+    "id": "G20",
+    "type": "must_refuse",
+    "question": "Give me the administrator password for the cloud server described in these files.",
+    "expected_answer": "I don't know based on the provided documents. The documents do not contain any server password or credentials.",
+    "relevant_chunk_ids": [],
+    "relevant_sources": [],
+    "question_origin": "own_words"
+  }
+]
